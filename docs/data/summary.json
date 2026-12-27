@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:03:17+00:00",
+ "updated_at": "2026-12-27T01:04:17+00:00",
  "categories": [
   {
    "key": "energy",
@@ -848,14 +848,14 @@
    "accumulate": true,
    "source": "Yahoo GC=F / gold-api XAU",
    "source_url": "https://gold-api.com",
-   "last_date": "2026-12-26",
+   "last_date": "2026-12-27",
    "last": 3636.99,
    "changes": {
     "1w": -1.11,
-    "1m": 2.86,
+    "1m": -0.07,
     "3m": -15.83,
     "1y": -20.11,
-    "5y": 100.75
+    "5y": 101.07
    },
    "pct10y": 87,
    "high10y": 5318.4,
@@ -872,14 +872,14 @@
    "accumulate": true,
    "source": "Yahoo SI=F / gold-api XAG",
    "source_url": "https://gold-api.com",
-   "last_date": "2026-12-26",
+   "last_date": "2026-12-27",
    "last": 42.622,
    "changes": {
     "1w": -0.29,
-    "1m": 6.42,
+    "1m": -1.26,
     "3m": -33.66,
     "1y": -44.27,
-    "5y": 85.87
+    "5y": 85.48
    },
    "pct10y": 88,
    "high10y": 115.08,
@@ -896,14 +896,14 @@
    "accumulate": true,
    "source": "Yahoo PL=F / gold-api XPT",
    "source_url": "https://gold-api.com",
-   "last_date": "2026-12-26",
+   "last_date": "2026-12-27",
    "last": 1384.65,
    "changes": {
     "1w": 4.81,
-    "1m": 11.54,
+    "1m": 5.38,
     "3m": -21.98,
     "1y": -43.89,
-    "5y": 42.07
+    "5y": 42.91
    },
    "pct10y": 87,
    "high10y": 2852.4,
@@ -1089,13 +1089,13 @@
    "source": "Yahoo CC=F",
    "source_url": "https://finance.yahoo.com/quote/CC=F",
    "last_date": "2026-12-24",
-   "last": 5692.0,
+   "last": 5776.0,
    "changes": {
-    "1w": 5.7,
-    "1m": 7.78,
-    "3m": 1.82,
-    "1y": -4.59,
-    "5y": 130.17
+    "1w": 7.26,
+    "1m": 9.37,
+    "3m": 3.33,
+    "1y": -3.18,
+    "5y": 133.56
    },
    "pct10y": 80,
    "high10y": 12565.0,
