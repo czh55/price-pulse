@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:04:17+00:00",
+ "updated_at": "2026-12-28T01:05:22+00:00",
  "categories": [
   {
    "key": "energy",
@@ -848,18 +848,18 @@
    "accumulate": true,
    "source": "Yahoo GC=F / gold-api XAU",
    "source_url": "https://gold-api.com",
-   "last_date": "2026-12-27",
-   "last": 3636.99,
+   "last_date": "2026-12-28",
+   "last": 3623.13,
    "changes": {
-    "1w": -1.11,
-    "1m": -0.07,
-    "3m": -15.83,
-    "1y": -20.11,
-    "5y": 101.07
+    "1w": -0.35,
+    "1m": -0.45,
+    "3m": -13.08,
+    "1y": -20.42,
+    "5y": 100.07
    },
    "pct10y": 87,
    "high10y": 5318.4,
-   "low10y": 1137.3,
+   "low10y": 1139.4,
    "stale": false
   },
   {
@@ -872,14 +872,14 @@
    "accumulate": true,
    "source": "Yahoo SI=F / gold-api XAG",
    "source_url": "https://gold-api.com",
-   "last_date": "2026-12-27",
-   "last": 42.622,
+   "last_date": "2026-12-28",
+   "last": 42.765,
    "changes": {
-    "1w": -0.29,
-    "1m": -1.26,
-    "3m": -33.66,
-    "1y": -44.27,
-    "5y": 85.48
+    "1w": 2.0,
+    "1m": -0.93,
+    "3m": -30.15,
+    "1y": -44.09,
+    "5y": 85.04
    },
    "pct10y": 88,
    "high10y": 115.08,
@@ -896,14 +896,14 @@
    "accumulate": true,
    "source": "Yahoo PL=F / gold-api XPT",
    "source_url": "https://gold-api.com",
-   "last_date": "2026-12-27",
+   "last_date": "2026-12-28",
    "last": 1384.65,
    "changes": {
-    "1w": 4.81,
+    "1w": 5.2,
     "1m": 5.38,
-    "3m": -21.98,
+    "3m": -19.55,
     "1y": -43.89,
-    "5y": 42.91
+    "5y": 41.42
    },
    "pct10y": 87,
    "high10y": 2852.4,
@@ -920,16 +920,16 @@
    "accumulate": true,
    "source": "Yahoo HG=F",
    "source_url": "https://finance.yahoo.com/quote/HG=F",
-   "last_date": "2026-12-24",
-   "last": 5.455,
+   "last_date": "2026-12-28",
+   "last": 5.534,
    "changes": {
-    "1w": 0.81,
-    "1m": 1.72,
-    "3m": -18.81,
-    "1y": -0.78,
-    "5y": 24.34
+    "1w": 2.18,
+    "1m": 0.31,
+    "3m": -15.72,
+    "1y": -4.02,
+    "5y": 25.2
    },
-   "pct10y": 90,
+   "pct10y": 91,
    "high10y": 6.804,
    "low10y": 2.119,
    "stale": false
@@ -945,13 +945,13 @@
    "source": "Yahoo ZW=F",
    "source_url": "https://finance.yahoo.com/quote/ZW=F",
    "last_date": "2026-12-24",
-   "last": 550.25,
+   "last": 549.75,
    "changes": {
-    "1w": -0.41,
-    "1m": -3.42,
-    "3m": -22.17,
-    "1y": 5.46,
-    "5y": -32.46
+    "1w": -0.5,
+    "1m": -3.51,
+    "3m": -22.24,
+    "1y": 5.37,
+    "5y": -32.53
    },
    "pct10y": 49,
    "high10y": 1425.25,
@@ -969,15 +969,15 @@
    "source": "Yahoo ZC=F",
    "source_url": "https://finance.yahoo.com/quote/ZC=F",
    "last_date": "2026-12-24",
-   "last": 445.75,
+   "last": 446.0,
    "changes": {
-    "1w": 0.96,
-    "1m": 2.71,
-    "3m": -15.5,
-    "1y": -1.16,
-    "5y": -26.41
+    "1w": 1.02,
+    "1m": 2.76,
+    "3m": -15.45,
+    "1y": -1.11,
+    "5y": -26.37
    },
-   "pct10y": 58,
+   "pct10y": 59,
    "high10y": 818.25,
    "low10y": 302.75,
    "stale": false
@@ -993,15 +993,15 @@
    "source": "Yahoo ZS=F",
    "source_url": "https://finance.yahoo.com/quote/ZS=F",
    "last_date": "2026-12-24",
-   "last": 1279.0,
+   "last": 1276.0,
    "changes": {
-    "1w": 1.55,
-    "1m": 3.65,
-    "3m": -2.92,
-    "1y": 20.29,
-    "5y": -3.98
+    "1w": 1.31,
+    "1m": 3.4,
+    "3m": -3.15,
+    "1y": 20.01,
+    "5y": -4.2
    },
-   "pct10y": 72,
+   "pct10y": 71,
    "high10y": 1769.0,
    "low10y": 791.0,
    "stale": false
@@ -1017,13 +1017,13 @@
    "source": "Yahoo ZR=F",
    "source_url": "https://finance.yahoo.com/quote/ZR=F",
    "last_date": "2026-12-24",
-   "last": 19.58,
+   "last": 20.055,
    "changes": {
-    "1w": 4.48,
-    "1m": 3.96,
-    "3m": 18.2,
-    "1y": 97.48,
-    "5y": 39.36
+    "1w": 7.02,
+    "1m": 6.48,
+    "3m": 21.07,
+    "1y": 102.27,
+    "5y": 42.74
    },
    "pct10y": 100,
    "high10y": 22.065,
@@ -1041,15 +1041,15 @@
    "source": "Yahoo KC=F",
    "source_url": "https://finance.yahoo.com/quote/KC=F",
    "last_date": "2026-12-24",
-   "last": 293.15,
+   "last": 285.0,
    "changes": {
-    "1w": 1.4,
-    "1m": 9.16,
-    "3m": 6.46,
-    "1y": -15.07,
-    "5y": 26.79
+    "1w": -1.42,
+    "1m": 6.13,
+    "3m": 3.5,
+    "1y": -17.43,
+    "5y": 23.27
    },
-   "pct10y": 84,
+   "pct10y": 82,
    "high10y": 438.9,
    "low10y": 86.65,
    "stale": false
@@ -1065,15 +1065,15 @@
    "source": "Yahoo SB=F",
    "source_url": "https://finance.yahoo.com/quote/SB=F",
    "last_date": "2026-12-24",
-   "last": 17.5,
+   "last": 17.48,
    "changes": {
-    "1w": -1.46,
-    "1m": -0.91,
-    "3m": -0.46,
-    "1y": 14.45,
-    "5y": -9.04
+    "1w": -1.58,
+    "1m": -1.02,
+    "3m": -0.57,
+    "1y": 14.32,
+    "5y": -9.15
    },
-   "pct10y": 56,
+   "pct10y": 55,
    "high10y": 27.95,
    "low10y": 9.21,
    "stale": false
@@ -1137,13 +1137,13 @@
    "source": "Yahoo HE=F",
    "source_url": "https://finance.yahoo.com/quote/HE=F",
    "last_date": "2026-12-24",
-   "last": 58.95,
+   "last": 59.0,
    "changes": {
-    "1w": 1.9,
-    "1m": 13.8,
-    "3m": -25.57,
-    "1y": -30.69,
-    "5y": -29.17
+    "1w": 1.99,
+    "1m": 13.9,
+    "3m": -25.51,
+    "1y": -30.63,
+    "5y": -29.11
    },
    "pct10y": 11,
    "high10y": 122.875,
@@ -1161,15 +1161,15 @@
    "source": "Yahoo LE=F",
    "source_url": "https://finance.yahoo.com/quote/LE=F",
    "last_date": "2026-12-24",
-   "last": 222.575,
+   "last": 226.7,
    "changes": {
-    "1w": 3.07,
-    "1m": -1.47,
-    "3m": 1.6,
-    "1y": -2.68,
-    "5y": 62.4
+    "1w": 4.98,
+    "1m": 0.35,
+    "3m": 3.48,
+    "1y": -0.87,
+    "5y": 65.41
    },
-   "pct10y": 88,
+   "pct10y": 90,
    "high10y": 258.475,
    "low10y": 83.825,
    "stale": false
